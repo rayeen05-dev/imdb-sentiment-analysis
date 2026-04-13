@@ -7,6 +7,8 @@ __pycache__/
 venv/
 env/
 
+#Dataset 
+data/
 # TensorFlow
 *.keras
 models/*.keras
