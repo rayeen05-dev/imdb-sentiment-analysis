@@ -22,6 +22,25 @@ data/aclImdb/
     ├── pos/
     └── neg/
 ```
+## Dataset Setup
+
+This project does not include the IMDB dataset due to size constraints.
+
+Before running the project, you must manually download and place the dataset in the correct directory.
+### Download Instructions
+
+1. Download the dataset from:
+   https://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz
+
+2. Extract the archive:
+
+```bash id="ds2"
+tar -xvf aclImdb_v1.tar
+```
+3. Move the extracted folder into the project structure:
+```bash id="ds2"
+mv aclImdb data/
+```
 
 ## Model Architecture
 
